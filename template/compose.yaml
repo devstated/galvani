@@ -109,7 +109,7 @@ services:
 
   database:
     <<: *hardening
-    image: docker.io/library/postgres:18-alpine
+    image: docker.io/library/postgres:19-alpine
     # Run as the postgres user directly: no root entrypoint, no capabilities needed.
     user: postgres
     environment:
